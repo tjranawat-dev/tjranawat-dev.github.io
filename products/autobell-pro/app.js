@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const RELEASE_URL = 'https://github.com/tjranawat-dev/autobell-pro-releases/releases/latest';
+  const RELEASE_URL = 'https://github.com/tjranawat-dev/autobell-pro-releases/releases/download/v1.2.0/Auto.Bell.System.Pro.Setup.1.2.0.exe';
   const PHONE = '918107758158';
   const hi = {
     skip: 'मुख्य सामग्री पर जाएँ',
@@ -103,7 +103,7 @@
       ? 'नमस्ते, मुझे Auto Bell System Pro v1.2.0 के लाइसेंस, कीमत और खरीद की जानकारी चाहिए।'
       : 'Hello, I would like to know the price and purchase details for an Auto Bell System Pro v1.2.0 license.';
     document.querySelectorAll('[data-wa]').forEach(el => {el.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(contactMessage)}`;});
-    document.querySelectorAll('a[href*="autobell-pro-releases/releases/latest"]').forEach(el => { el.href = RELEASE_URL; });
+    document.querySelectorAll('a[data-download]').forEach(el => { el.href = RELEASE_URL; });
     document.title = lang === 'hi' ? 'ऑटो बेल सिस्टम प्रो — स्वचालित विद्यालय घंटी एवं घोषणा सॉफ्टवेयर' : 'Auto Bell System Pro — Smart School Bell & Announcements';
     document.getElementById('viewerClose').setAttribute('aria-label',lang === 'hi' ? 'तस्वीर बंद करें' : 'Close screenshot');
     document.getElementById('viewerPrev').setAttribute('aria-label',lang === 'hi' ? 'पिछली तस्वीर' : 'Previous screenshot');
