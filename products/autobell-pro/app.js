@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const RELEASE_URL = 'https://github.com/tjranawat-dev/autobell-pro-releases/releases/download/v1.2.0/Auto.Bell.System.Pro.Setup.1.2.0.exe';
+  const RELEASE_URL = 'https://github.com/tjranawat-dev/autobell-pro-releases/releases/download/v1.2.1/Auto.Bell.System.Pro.Setup.1.2.1.exe';
   const PHONE = '918107758158';
   const hi = {
     skip: 'मुख्य सामग्री पर जाएँ',
@@ -14,7 +14,7 @@
     heroOfferFine: 'न्यू लॉन्चिंग डिस्काउंट कभी भी समाप्त किया जा सकता है। सभी कीमतें भारतीय रुपये (INR) में हैं।',
     pricingEyebrow: 'न्यू लॉन्चिंग ऑफर • ₹6,001 की बचत',
     pricingTitle: 'विद्यालय की स्मार्ट ऑटोमेशन, अब खास लॉन्चिंग कीमत पर।',
-    pricingDesc: 'Auto Bell System Pro v1.2.0 में स्वचालित घंटियाँ, घोषणाएँ, विद्यार्थियों के जन्मदिन, कस्टम ऑडियो और डाटा बैकअप—सब एक ही डेस्कटॉप सॉफ्टवेयर में।',
+    pricingDesc: 'Auto Bell System Pro v1.2.1 में स्वचालित घंटियाँ, घोषणाएँ, विद्यार्थियों के जन्मदिन, कस्टम ऑडियो और डाटा बैकअप—सब एक ही डेस्कटॉप सॉफ्टवेयर में।',
     pricingBenefit1: 'स्वचालित घंटियाँ और घोषणाएँ',
     pricingBenefit2: 'हिन्दी और अंग्रेज़ी इंटरफ़ेस',
     pricingBenefit3: 'लाइसेंस खरीदने में सीधी सहायता',
@@ -50,12 +50,12 @@
     f5Title: 'विद्यार्थी जन्मदिन उद्घोषक', f5Desc: 'व्यक्तिगत जन्मदिन संदेश, Excel इम्पोर्ट, घोषणा का समय और लंबी छुट्टियों का प्रबंधन।',
     f6Title: 'बैकअप, रिस्टोर और ट्रांसफर', f6Desc: 'बैकअप से सेटिंग्स व विद्यार्थी डाटा सुरक्षित रखें और पात्र लाइसेंस दूसरे कंप्यूटर पर सुरक्षित स्थानांतरित करें।',
     shotsEyebrow: 'सॉफ्टवेयर के अंदर की झलक', shotsTitle: 'वास्तविक स्क्रीनशॉट देखें।',
-    shotsDesc: 'Auto Bell System Pro v1.2.0 की वास्तविक स्क्रीन। बड़ी तस्वीर देखने के लिए किसी भी स्क्रीनशॉट पर क्लिक करें।',
+    shotsDesc: 'Auto Bell System Pro v1.2.1 की वास्तविक स्क्रीन। बड़ी तस्वीर देखने के लिए किसी भी स्क्रीनशॉट पर क्लिक करें।',
     shot1: 'डैशबोर्ड और नियंत्रण', shot2: 'घंटी समय-सारणी एडिटर', shot3: 'कस्टम ऑडियो घंटियाँ', shot4: 'दैनिक समय-सारणी',
     shot5: 'जन्मदिन घोषणा सेटिंग्स', shot6: 'अवकाश और Excel विकल्प', shot7: 'विद्यार्थी प्रबंधन',
     galleryNote: 'स्क्रीनशॉट हिन्दी इंटरफ़ेस के हैं; सॉफ्टवेयर अंग्रेज़ी में भी उपलब्ध है। गोपनीयता के लिए विद्यार्थियों का व्यक्तिगत डाटा छिपाया गया है।',
     stepsEyebrow: 'शुरू करना आसान है', stepsTitle: 'इंस्टॉल से पहली घंटी तक।', stepsDesc: 'विद्यालय स्टाफ के लिए सरल प्रक्रिया—किसी तकनीकी विशेषज्ञ की आवश्यकता नहीं।',
-    step1Title: 'डाउनलोड और इंस्टॉल करें', step1Desc: 'हमारे आधिकारिक GitHub रिलीज़ से v1.2.0 का Windows इंस्टॉलर सीधे डाउनलोड करें।',
+    step1Title: 'डाउनलोड और इंस्टॉल करें', step1Desc: 'हमारे आधिकारिक GitHub रिलीज़ से v1.2.1 का Windows इंस्टॉलर सीधे डाउनलोड करें।',
     step2Title: 'अपना लाइसेंस प्राप्त करें', step2Desc: 'न्यू लॉन्च ऑफर में लाइसेंस ₹4,999 का है (सामान्य कीमत ₹11,000)। भुगतान और एक्टिवेशन के लिए सीधे संपर्क करें।',
     step3Title: 'समय-सारणी बनाएँ', step3Desc: 'घंटियों के समय, ध्वनि और घोषणाएँ जोड़ें और दैनिक बेल सिस्टम चालू करें।',
     faqEyebrow: 'ज़रूरी जानकारी', faqTitle: 'आपके प्रश्नों के उत्तर।', faqDesc: 'विद्यालय के लिए यह सॉफ्टवेयर चुनने से पहले कुछ उपयोगी बातें।', faqContact: 'कोई और प्रश्न पूछें ↗',
@@ -66,7 +66,7 @@
     q5: 'क्या हिन्दी और अंग्रेज़ी दोनों समर्थित हैं?', a5: 'हाँ, सॉफ्टवेयर का इंटरफ़ेस हिन्दी और अंग्रेज़ी दोनों में उपलब्ध है। घोषणाओं का उच्चारण उपलब्ध इंस्टॉल्ड आवाज़ पर निर्भर करेगा।',
     ctaEyebrow: 'अपने विद्यालय को व्यवस्थित बनाना चाहते हैं?', ctaTitle: 'घंटी अपने आप बजे। आपका ध्यान शिक्षण पर रहे।',
     ctaDesc: 'सॉफ्टवेयर की जानकारी देखें, इंस्टॉलर डाउनलोड करें और वैध एक्टिवेशन लाइसेंस या सहायता के लिए संपर्क करें।',
-    ctaDownload: 'नवीनतम v1.2.0 डाउनलोड करें', ctaTalk: '₹4,999 में खरीदें / संपर्क करें',
+    ctaDownload: 'नवीनतम v1.2.1 डाउनलोड करें', ctaTalk: '₹4,999 में खरीदें / संपर्क करें',
     ctaFine: 'Windows डेस्कटॉप सॉफ्टवेयर · लाइसेंस अलग से खरीदना होगा · सीधी सहायता उपलब्ध',
     footerTag: 'हर सही घंटी के साथ, बेहतर विद्यालय दिवस।', footerRelease: 'आधिकारिक डाउनलोड ↗', footerSupport: 'सहायता हेतु संपर्क ↗',
     footerCredit: 'निर्माता: TECHNO CARE SERVICES', footerDisclaimer: 'विद्यालयों और संस्थानों के लिए स्वतंत्र डेस्कटॉप सॉफ्टवेयर।'
@@ -126,8 +126,8 @@
       el.setAttribute('aria-pressed',String(selected));
     });
     const contactMessage = lang === 'hi'
-      ? 'नमस्ते, मैं Auto Bell System Pro v1.2.0 का न्यू लॉन्च ऑफर ₹4,999 (सामान्य कीमत ₹11,000) में लाइसेंस खरीदना चाहता/चाहती हूँ। कृपया भुगतान और एक्टिवेशन की जानकारी दें।'
-      : 'Hello, I would like to purchase the Auto Bell System Pro v1.2.0 license at the new launch price of INR 4,999 (regular INR 11,000). Please share payment and activation details.';
+      ? 'नमस्ते, मैं Auto Bell System Pro v1.2.1 का न्यू लॉन्च ऑफर ₹4,999 (सामान्य कीमत ₹11,000) में लाइसेंस खरीदना चाहता/चाहती हूँ। कृपया भुगतान और एक्टिवेशन की जानकारी दें।'
+      : 'Hello, I would like to purchase the Auto Bell System Pro v1.2.1 license at the new launch price of INR 4,999 (regular INR 11,000). Please share payment and activation details.';
     document.querySelectorAll('[data-wa]').forEach(el => {el.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(contactMessage)}`;});
     document.querySelectorAll('a[data-download]').forEach(el => { el.href = RELEASE_URL; });
     document.title = lang === 'hi' ? 'ऑटो बेल सिस्टम प्रो — स्वचालित विद्यालय घंटी एवं घोषणा सॉफ्टवेयर' : 'Auto Bell System Pro — Smart School Bell & Announcements';
